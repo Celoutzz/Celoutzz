@@ -55,4 +55,4 @@ Estudando para o **Fortinet NSE 4** e evoluindo o Ghostint.
 ## `> contact --list`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](TROQUE-pelo-link-do-seu-linkedin)
-[![Instagram](http
+
