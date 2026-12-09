@@ -21,7 +21,7 @@ separando sempre o que é FATO do que é HIPÓTESE.
 
 ## `> ls ~/projects`
 
-### 👻 [Ghostint](https://github.com/Celoutzz/ghostint) (TROQUE se o nome do repositório for outro)
+### 👻 [Ghostint](https://github.com/Celoutzz/ghostint)
 Briefing de threat intelligence para analistas de SOC. Recebe um IP, domínio, URL ou hash, consulta várias fontes em paralelo e entrega:
 - conclusão primeiro, com **reputação**, **confiança da avaliação** e **sinais históricos** separados;
 - fatos com fonte e data, e hipóteses rotuladas como tal;
