@@ -39,8 +39,15 @@ Briefing de threat intelligence para analistas de SOC. Recebe um IP, domínio, U
 **Ferramentas de SOC:** Microsoft Sentinel (KQL) · CrowdStrike Falcon · Fortinet
 
 ## `> cat certs.txt`
+- Microsoft Windows 11 Administrator
+- Certified Threat Hunting and Incident Response Investigation
+- Certified Threat Intelligence and Governance Analyst
+- Digital Forensics & Incident Investigation
+- Incident Responder - Falcon
+- Cibersegurança - Hackers do Bem
+- SOC Analyst - IBsec
 - Fortinet NSE 3
-- TROQUE: outras certificações que você já tiver (só coloque as que realmente concluiu)
+
 
 ## `> echo $NEXT`
 Estudando para o **Fortinet NSE 4** e evoluindo o Ghostint.
